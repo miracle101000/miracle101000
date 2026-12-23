@@ -1,8 +1,8 @@
 <h1 align="center">Hi, I'm Miracle Okolo 👋</h1>
 
 <p align="center">
-  <b>Software Engineer · FinTech, Full-Stack &amp; On-Device AI</b><br/>
-  TypeScript · PostgreSQL · Flutter · London, UK
+  <b>Software Engineer · Applied AI, Full-Stack &amp; Mobile</b><br/>
+  LLM agents · RAG · MCP · Python · TypeScript · Flutter · London, UK
 </p>
 
 <p align="center">
@@ -15,18 +15,29 @@
 
 ## About me
 
-Full-stack engineer with 7 years of Flutter experience (4 commercial) who ships everything from mobile apps to PostgreSQL ledgers. I'm drawn to products where correctness matters: payments, FinTech and on-device AI.
+AI and full-stack engineer who builds LLM agents with real evaluation behind them, and the production apps that put them in front of users. 7 years of Flutter experience (4 commercial), now shipping agent systems in Python and TypeScript.
 
-- Currently **Software Engineer at [Colnect](https://colnect.com)**, across 12+ live iOS and Android apps: cross-platform architecture, on-device AI and release engineering.
-- Built **[Fendo](https://fendomoney.com)**, a stablecoin payments platform on Supabase (PostgreSQL + TypeScript) and Flutter, with a double-entry ledger, row-level security and idempotent payments.
+- Currently **Software Engineer at [Colnect](https://colnect.com)**, across 12+ live iOS and Android apps, and **Principal Software Engineer (Mobile) at DIFY** (part-time).
+- Built **[finance-agent](https://github.com/miracle101000/finance-agent)**, a local LangGraph compliance agent over 5.7M UK company records with an MCP server and a LangSmith eval harness.
+- Built **NkowaAI**, a Claude agent that turns plain-English KYC/KYB requests into verification workflows across 71 tools in 7 African countries (private repo).
+- Built **[Fendo](https://fendomoney.com)**, a payments platform that processed live transactions: double-entry ledger, 173 row-level security policies, idempotent payments.
 - **MSc in Data Science with Distinction** from the University of Greenwich.
-- Open to mid-level full-stack, mobile and applied-AI roles: hybrid or on-site in London, or remote.
+- Open to applied-AI, full-stack and mobile roles: hybrid or on-site in London, or remote.
+
+## Applied AI
+
+| Project | What it does | Stack |
+| --- | --- | --- |
+| **[finance-agent](https://github.com/miracle101000/finance-agent)** | Local-first compliance analyst over a 5.7M-row Companies House warehouse plus regulatory PDFs. Hybrid retrieval in Qdrant (dense + BM25, rank fusion), MCP server, FastAPI + SSE, per-user memory, LangSmith evals (21/21 tool selection, LLM faithfulness judge), read-only SQL guard, quarantined uploads, Docker | Python · LangGraph · Ollama · DuckDB · Qdrant |
+| **NkowaAI** *(private)* | Claude agent chaining 71 verification tools across 7 African countries, streamed live to React. MCP server over stdio + HTTP with bearer auth, allowlist and audit log; CI-gated eval harness (41/41); prompt caching on a ~13.7k-token prefix; per-request cost/latency tracking; AES-256-GCM keys; HMAC-verified payment webhooks | TypeScript · Claude API · React · Firebase |
+| **On-device ML @ Colnect** | Customised YOLO Nano running live inference on iOS and Android through a cross-platform plugin; company SDK wrapping inference; Flutter FFI bindings into Rust + OpenCV for live image processing | Flutter · Swift · Kotlin · Rust · TFLite |
 
 ## Highlights
 
-- Cut weekly release time **from 2 hours to 20 minutes** by automating release pipelines across 12 iOS and Android apps (Fastlane, Bitbucket Pipelines, Xcode Cloud).
-- Built a cross-platform plugin running an **on-device YOLO object-detection** model, with the iOS side in Swift — first live inference on Android.
-- Designed a **120-table PostgreSQL schema** with a double-entry multi-ledger model, 173 row-level security policies and 42 scheduled pg_cron jobs for Fendo.
+- **Evaluation-first AI:** CI-gated eval harnesses that score tool choice, extracted identifiers and faithfulness — 41/41 on NkowaAI's latest run, 21/21 tool selection on the finance agent — with failures blocking releases.
+- Cut weekly release time **from 2 hours to 20 minutes** by automating release pipelines across 12 iOS and Android apps (Fastlane, Bitbucket Pipelines, Xcode Cloud, Jira REST API).
+- Built a cross-platform plugin running an **on-device YOLO object-detection** model — first live inference on Android — then the company SDK around it.
+- Designed a **120-table PostgreSQL schema** with a double-entry ledger, 173 row-level security policies and idempotent payment processing for Fendo.
 - Refactored a legacy FinTech app to MVVM, **cutting crashes by 25%**; KYC and biometric flows passed a third-party security audit with zero findings.
 - Shipped **HeartifyNovel** to 50,000+ users with 65% 30-day retention.
 
@@ -49,8 +60,8 @@ Also: **[flap](https://github.com/miracle101000/flap)**, a Rust tool that genera
 
 | Role | Company | When | Highlight |
 | --- | --- | --- | --- |
-| Software Engineer — Mobile, AI &amp; Release Systems | [Colnect](https://colnect.com) | Jul&nbsp;2025&nbsp;⁠–⁠&nbsp;present | On-device YOLO detection plugin; release automation cut weekly releases 83% (2h → 20min) across 12+ apps |
-| Full-Stack Product Engineer (part-time) | [Fendo](https://fendomoney.com) | Aug&nbsp;2026&nbsp;⁠–⁠&nbsp;Nov&nbsp;2026 | Stablecoin payments platform: double-entry ledger, 173 RLS policies, 90+ TypeScript edge functions |
+| Principal Software Engineer (Mobile, part-time) | DIFY | Dec&nbsp;2026&nbsp;⁠–⁠&nbsp;present | Driving-lesson booking platform: Stripe payments, Google Maps, Firebase |
+| Software Engineer — Mobile, AI &amp; Release Systems | [Colnect](https://colnect.com) | Jul&nbsp;2025&nbsp;⁠–⁠&nbsp;present | On-device YOLO detection plugin + company inference SDK; release automation cut weekly releases 83% (2h → 20min) across 12+ apps |
 | Mobile Developer (contract) | eTranzact PLC | Apr&nbsp;2025&nbsp;⁠–⁠&nbsp;Sep&nbsp;2025 | ~25% fewer crashes after an MVVM refactor; security audit passed with zero findings |
 | Flutter Engineer (part-time) | LePal.ai | Jul&nbsp;2024&nbsp;⁠–⁠&nbsp;Nov&nbsp;2024 | Design-led UI and 60 fps animations for a mental-health app |
 | Freelance Flutter Engineer | Self-employed | Dec&nbsp;2022&nbsp;⁠–⁠&nbsp;Mar&nbsp;2025 | HeartifyNovel on Google Play: 50,000+ users, 65% 30-day retention |
@@ -58,12 +69,12 @@ Also: **[flap](https://github.com/miracle101000/flap)**, a Rust tool that genera
 
 ## Skills
 
-- **Full-stack & data:** TypeScript, PostgreSQL, Supabase (RLS, edge functions, pg_cron), REST, Firebase / Firestore
+- **AI:** LLM agents and tool calling, Claude API, LangGraph, LangSmith, RAG and hybrid retrieval, MCP servers, Ollama, Qdrant, prompt caching
+- **Full-stack & data:** TypeScript, Python, FastAPI, PostgreSQL, Supabase (RLS, edge functions, pg_cron), DuckDB, REST, Firebase / Firestore
 - **Mobile:** Flutter, Dart, Swift / SwiftUI, Kotlin, Objective-C
 - **On-device AI:** Core ML, LiteRT / TensorFlow Lite, YOLO, Core Haptics, CoreMotion
-- **Architecture & state:** Riverpod, Provider, BLoC, MVVM, shared modules across a multi-app fleet
-- **Delivery:** Fastlane CI/CD, Bitbucket Pipelines, Xcode Cloud, App Store & Google Play releases
-- **Also:** Python (data science), Rust, gRPC
+- **Delivery:** Docker, Fastlane CI/CD, Bitbucket Pipelines, Xcode Cloud, App Store & Google Play releases
+- **Also:** Rust, gRPC
 
 ## Education
 
